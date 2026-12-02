@@ -70,17 +70,3 @@ class Library:
             book.is_available=True
             self.save()
             print("Book returned")
-
-b1=Book("bnava","sadi",True)
-print(b1)
-lib=Library()
-lib.show_books()
-for b in lib.search_book("python"):
-    print(b)
-
-lib.borrow("bnava")
-lib.borrow("bnava")
-lib.show_books()
-lib.return_book("bnava")
-lib.borrow("xyz")
-
