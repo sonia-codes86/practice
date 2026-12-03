@@ -49,6 +49,8 @@ class Library:
         return None
 
     def borrow(self,title):
+        if not title.strip() or title.strip()=="":
+            raise ValueError("Title cannot be empty")
         book=self.find_book(title)
         if book is None:
             print("Book not found")
