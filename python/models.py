@@ -26,12 +26,16 @@ class Library:
                 self.books=[Book(**item)for item in data]
         except FileNotFoundError:
             self.books=[]
+        except json.JSONDecodeError:
+            print("File is corrupted, stating fresh")
 
     def save(self):
         with open(self.filename,"w",encoding="utf-8")as f:
             json.dump([b.to_dict()for b in self.books],f,ensure_ascii=False,indent=4)
 
     def add_book(self,title,author):
+        if title.strip()=="" or author.strip()=="":
+            raise ValueError("Title or author cannot be empty")
         self.books.append(Book(title, author))
         self.save()
 
@@ -49,8 +53,6 @@ class Library:
         return None
 
     def borrow(self,title):
-        if not title.strip() or title.strip()=="":
-            raise ValueError("Title cannot be empty")
         book=self.find_book(title)
         if book is None:
             print("Book not found")

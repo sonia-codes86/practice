@@ -7,9 +7,12 @@ while True:
         print(item)
     choice=input("Enter your choice:")
     if choice=="1":
-        title=input("Enter your title:")
-        author=input("Enter your author:")
-        lib.add_book(title,author)
+        try:
+           title=input("Enter your title:")
+           author=input("Enter your author:")
+           lib.add_book(title,author)
+        except ValueError as e:
+            print("Error:",e)
 
     elif choice=="2":
         lib.show_books()
