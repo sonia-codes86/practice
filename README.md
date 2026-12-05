@@ -5,7 +5,8 @@ My practice projects while learning JavaScript and Python.
 ## JavaScript
 - counter: a counter with plus , minus and reset buttons
 - prouduct-list : shows products with map and filter
-- api: fetches users from an API practice, shows them on the page and filters them while typing~
+- api: fetches users from an API practice, shows them on the page and filters them while typing
+- posts:loads posts from an API with a "Load more" button and error handling
 ## Python 
 - number-guessing-game: a simple guessing game
 - oop_practice: classes and objects (student,product,bankAccount,library)
