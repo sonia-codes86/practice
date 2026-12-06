@@ -14,3 +14,4 @@ My practice projects while learning JavaScript and Python.
 - inheritance: Person/Student, Animal/Dog/Cat, Employee/Manager, BankAccount/SavingsAccount
 - library_oop:library system split into modules (models.py , helpers.py , main.py) with a terminal menu , JSON storage, borrow and return 
 - api_requests:gets data from an API with the requests library
+- api_to_json: gets users from an API and saves them in a JSON file
