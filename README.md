@@ -7,6 +7,7 @@ My practice projects while learning JavaScript and Python.
 - prouduct-list : shows products with map and filter
 - api: fetches users from an API practice, shows them on the page and filters them while typing
 - posts: loads posts from an API with a "Load more" button and error handling
+- api_storage: fetches users from an API and caches them in localStorage
 ## Python 
 - number-guessing-game: a simple guessing game
 - oop_practice: classes and objects (student,product,bankAccount,library)
