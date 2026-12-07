@@ -1,5 +1,5 @@
 const list=document.getElementById("userList");
-
+const remove=document.getElementById("refreshBtn")
 function renderUser(users){
     list.innerHTML="";
     users.forEach((u) => {
@@ -40,4 +40,9 @@ async function fetchUser() {
     }
 }
 
+remove.addEventListener("click",() =>{
+    localStorage.removeItem("users");
+    list.innerHTML="";
+    loadUsers();
+});
 loadUsers();
